@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Astro Calendar//RU//EN
+
+BEGIN:VEVENT
+UID:mercury-neptune-retrograde-20260725@astrocalendar
+DTSTAMP:20260630T000000Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260725
+SUMMARY:Ретроградный Меркурий и Нептун
+DESCRIPTION:Период возможной путаницы, задержек и ошибок в коммуникациях. Рекомендуется проверять информацию и не принимать судьбоносных решений.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:caution-period@astrocalendar
+DTSTAMP:20260630T000000Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260725
+SUMMARY:Осторожный период
+DESCRIPTION:Лучше не принимать поспешных решений и перепроверять документы и договорённости.
+END:VEVENT
+
+END:VCALENDAR
